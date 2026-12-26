@@ -53,18 +53,6 @@ Proud member of **EBEN SYSTEM**.
 
 ---
 
-## 📊 GitHub Stats
-
-<div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=SEU-USERNAME&show_icons=true&bg_color=0B0B0F&title_color=F59E0B&text_color=E5E5E5&icon_color=F59E0B&hide_border=true"/>
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SEU-USERNAME&layout=compact&bg_color=0B0B0F&title_color=F59E0B&text_color=E5E5E5&hide_border=true"/>
-</div>
-
-<div align="center">
-  <img src="https://streak-stats.demolab.com?user=SEU-USERNAME&hide_border=true&background=0B0B0F&ring=F59E0B&fire=F59E0B&currStreakLabel=F59E0B&sideLabels=E5E5E5&currStreakNum=F59E0B&sideNums=E5E5E5&dates=8B8B8B"/>
-</div>
-
----
 
 ## 💭 Philosophy
 
