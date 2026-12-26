@@ -13,7 +13,7 @@
 
 ## 👨🏾‍💻 About Me
 
-I'm **Nelson Martins** 🇦🇴 — a high school student from **Angola**, teaching myself digital design, step by step, from logic gates to a RISC-V core.
+I'm **Nelson Martins** 🇦🇴 — a high school student from **Angola**, learning myself digital design, step by step, from logic gates to a RISC-V core.
 
 - 🔭 Currently learning: **Verilog, RISC-V & digital logic**
 - 🌱 Building my foundations in **circuits and computer architecture**
