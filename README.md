@@ -20,7 +20,7 @@ I'm **Nelson Martins** 🇦🇴 — a high school student from **Angola**, learn
 - 🎓 Next stop: **Computer Engineering**
 - 🎯 Mission: **CPU / GPU / NPU design** — the hardware that powers AI
 - 🚀 Long-term dream: **robotics & space**
-- ⚡ Fun fact: I believe Angola deserves a seat at the silicon table
+- ⚡ Fun fact: I believe Angola deserves a seat at on the silicon table
 
 ---
 
