@@ -6,7 +6,12 @@ txt = bytes(int(b, 2) for b in binary.split()).decode('utf-8')
 
 print("-----------------------------------------------------")
 print(num)
+
 print("-----------------------------------------------------")
 print(binary)
+
 print("-----------------------------------------------------")
 print(txt)
+
+print("-----------------------------------------------------")
+print(f"character: {len(text)}\nbytes: {len(text.encode('utf-8'))}")
