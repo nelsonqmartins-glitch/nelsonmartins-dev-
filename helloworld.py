@@ -1,3 +1,12 @@
 text = "Hello World"
-binary = " ".join(f"{c:08b}" for c in text.encode("utf-8"))
+
+num = list(text.encode("utf-8"))
+binary = " ".join(f"{c:08b}" for c in num)
+txt = bytes(int(b, 2) for b in binary.split()).decode('utf-8')
+
+print("-----------------------------------------------------")
+print(num)
+print("-----------------------------------------------------")
 print(binary)
+print("-----------------------------------------------------")
+print(txt)
